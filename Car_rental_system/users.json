@@ -1,0 +1,12 @@
+[
+    {
+        "username": "maaz",
+        "password": "maaz123",
+        "wallet": 10000
+    },
+    {
+        "username": "shaheer",
+        "password": "shaheer123",
+        "wallet": 15000
+    }
+]

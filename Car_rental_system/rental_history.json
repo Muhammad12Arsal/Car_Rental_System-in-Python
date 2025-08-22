@@ -1,0 +1,9 @@
+[
+    {
+        "username": "maaz123",
+        "car_id": "C003",
+        "rent": 3000,
+        "rental_date": "2025-05-16",
+        "expected_return_date": "2025-05-19"
+    }
+]

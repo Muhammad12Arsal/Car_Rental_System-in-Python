@@ -1,0 +1,23 @@
+[
+    {
+        "car_id": "C001",
+        "brand": "Toyota",
+        "model": "Corolla",
+        "price_per_day": 3000,
+        "is_available": true
+    },
+    {
+        "car_id": "C002",
+        "brand": "Honda",
+        "model": "Civic",
+        "price_per_day": 3500,
+        "is_available": true
+    },
+    {
+        "car_id": "C003",
+        "brand": "Suzuki",
+        "model": "Swift",
+        "price_per_day": 2500,
+        "is_available": false
+    }
+]
